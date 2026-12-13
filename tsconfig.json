@@ -3,7 +3,7 @@
         "experimentalDecorators": true,
         "declaration": false,
         "module": "commonjs",
-        "moduleResolution": "node16",
+        "moduleResolution": "node",
         "resolveJsonModule": true,
         "lib": [
             "esnext"
